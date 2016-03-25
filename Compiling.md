@@ -1,0 +1,1 @@
+![](https://github.com/shivamchoudhary/SwitchON/blob/develop/docs/design/Pictures/meme.jpg)
